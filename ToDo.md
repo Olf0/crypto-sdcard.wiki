@@ -4,6 +4,6 @@ Revert [commit \#2bf46d9](https://github.com/Olf0/crypto-sdcard/commit/2bf46d9d6
 The strings *crypto-sdcard* generates and uses in [96-cryptosd.rules](https://github.com/Olf0/crypto-sdcard/blob/master/udev/rules.d/96-cryptosd.rules) for device naming should always be free of escape sequences and other "potentially dangerous" characters.  If some flaw causes this not to be true anymore (e.g., see issue #115), it is good, that udev might filter device strings (although this mechanism makes debugging such flaws harder).
 * Check sense of `MODE="0660"`:
   1. Apparently superfluous in the "unlocking" rules.
-  1. Can it be user mounted per `udisksctl mount`, when using `MODE="0666"` in the "mounting rules" and a "non-`system`" POLKIT rule?
+  1. Can it be user mounted per `udisksctl mount`, when not setting it (or using `MODE="0666"`) in the "mounting rules" and a "non-`system`" POLKIT rule?
 * Check sense of `GROUP="disk"`:<br />
   Apparently superfluous?!?
