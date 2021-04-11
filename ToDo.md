@@ -4,14 +4,14 @@ ToDos:
   The same goes for powering off media and external usb devices.
 
 Starting points for that:
-* Removable?
+* Removable {0|1}?
   * Disk only: `cat /sys/block/sda/removable`
-* Rotational?
+* Rotational {0|1}?
   * Disk only: `cat /sys/block/sda/queue/rotational`
 * Able to set power save mode {on|off|auto}?
   * Disk & Partition: `cat /sys/block/sda/power/control` & `cat /sys/block/sda/sda1/power/control`
   * Disk also: `cat /sys/block/sda/device/power/control`
-* Supports Discards?
+* Supports Discards (in bytes)?
   1. Per ATTR{discard_alignment}!="0", but IIRC that was an unreliable indicator.
      * Disk & Partition: `cat /sys/block/sda/discard_alignment` & `cat /sys/block/sda/sda1/discard_alignment`
   1. Per ATTR{queue/discard_granularity}!="0", but that is ...
