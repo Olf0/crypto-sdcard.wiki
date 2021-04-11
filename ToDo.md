@@ -9,10 +9,10 @@ Starting points for that:
 * Rotational?
   * Disk only: `cat /sys/block/sda/queue/rotational`
 * Able to set power save mode {on|off|auto}?
-  * Disk & Partition: `cat /sys/block/sda/power/control` / `cat /sys/block/sda/sda1/power/control`
+  * Disk & Partition: `cat /sys/block/sda/power/control` & `cat /sys/block/sda/sda1/power/control`
   * Disk also: `cat /sys/block/sda/device/power/control`
 * Supports Discards?
   1. Per ATTR{discard_alignment}!="0", but IIRC that was an unreliable indicator.
-     * Disk & Partition: `cat /sys/block/sda/discard_alignment` / `cat /sys/block/sda/sda1/discard_alignment`
+     * Disk & Partition: `cat /sys/block/sda/discard_alignment` & `cat /sys/block/sda/sda1/discard_alignment`
   1. Per ATTR{queue/discard_granularity}!="0", but that is ...
      * Disk only: `cat /sys/block/sda/queue/discard_granularity`
