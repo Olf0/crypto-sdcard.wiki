@@ -3,7 +3,7 @@
 * Allow users to eject media, if the device (e.g., an optical drive attached via USB) is capable of that (or just always).<br />
   The same goes for powering off media and external usb devices.
 
-### Starting points for that
+### Potential starting points
 * Removable {0|1}?
   * Disk only: `cat /sys/block/sda/removable`
 * Rotational {0|1}?
