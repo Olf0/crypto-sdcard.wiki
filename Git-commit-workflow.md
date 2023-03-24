@@ -25,4 +25,4 @@ Release branch specific commits (i.e., pull requests which are directed at a git
 
 Note that above diagram also tries to depict that the two `sfos340`-branches should not contain branch-specific commits (except for the uncommented dependencies on SailfishOS release versions) compared to `master` respectively `qcrypto` (i.e., these are just temporal stages), in contrast to the `sfos220`-, `sfos321`- and `sfos401`-branches, which do differ by code and configuration specifically for the SailfishOS releases they support.
 
-Also note that the basic idea is to accumulate pull requests (PRs) merged into the `master` branch, move them in tranches (i.e., from time to time) into both, the `qcrypto` branch and then further to the `sfos???+qcrypto` release branches, plus directly into the regular release branches.
+Also note that the basic idea is to accumulate pull requests (PRs) merged into the `master` branch, move them in tranches (i.e., from time to time) into both, the `qcrypto` branch and then further to the `sfos???+qcrypto` release branches, plus directly into the regular release branches `sfos???`.
